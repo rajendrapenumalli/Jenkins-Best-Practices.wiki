@@ -8,5 +8,5 @@ Welcome to the JenkinsGroovy wiki!
 
 Installing Jenkins on CentOS:
 https://www.vultr.com/docs/how-to-install-jenkins-on-centos-7
-
+http://www.scmgalaxy.com/tutorials/complete-guide-to-use-jenkins-cli-command-line/
         
